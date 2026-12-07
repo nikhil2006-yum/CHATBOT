@@ -1,5 +1,11 @@
 # 🤖 AI Chatbot with NLP & Memory
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Python-3776AB-undefined?style=for-the-badge" alt="Language-Python-3776AB">
+  <img src="https://img.shields.io/badge/Framework-Flask-000000-undefined?style=for-the-badge" alt="Framework-Flask-000000">
+  <img src="https://img.shields.io/badge/NLP-NLTK-4B8BBE-undefined?style=for-the-badge" alt="NLP-NLTK-4B8BBE">
+</p>
+
 A web-based AI chatbot built using Python, Flask, and NLTK.
 This chatbot processes user input using basic NLP techniques and maintains conversation history for contextual interaction.
 
@@ -27,8 +33,8 @@ This chatbot processes user input using basic NLP techniques and maintains conve
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-chatbot.git
-cd ai-chatbot
+git clone https://github.com/nikhil2006-yum/CHATBOT.git
+cd CHATBOT
 pip install -r requirements.txt
 ```
 
