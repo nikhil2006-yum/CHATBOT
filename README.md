@@ -1,9 +1,9 @@
 # 🤖 AI Chatbot with NLP & Memory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Language-Python-3776AB-undefined?style=for-the-badge" alt="Language-Python-3776AB">
-  <img src="https://img.shields.io/badge/Framework-Flask-000000-undefined?style=for-the-badge" alt="Framework-Flask-000000">
-  <img src="https://img.shields.io/badge/NLP-NLTK-4B8BBE-undefined?style=for-the-badge" alt="NLP-NLTK-4B8BBE">
+  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge" alt="Language-Python-3776AB">
+  <img src="https://img.shields.io/badge/Framework-Flask-000000?style=for-the-badge" alt="Framework-Flask-000000">
+  <img src="https://img.shields.io/badge/NLP-NLTK-4B8BBE?style=for-the-badge" alt="NLP-NLTK-4B8BBE">
 </p>
 
 A web-based AI chatbot built using Python, Flask, and NLTK.
